@@ -165,7 +165,6 @@ footer{margin-top:auto;background:var(--navy);color:var(--sky);padding:22px 0 30
             <li><b>Windows:</b> se aparecer “O Windows protegeu o computador”, clique em “Mais informações” e depois em “Executar assim mesmo”.</li>
             <li><b>Mac Intel:</b> se o Mac bloquear, abra Ajustes do Sistema &gt; Privacidade e Segurança e clique em “Abrir Mesmo Assim”.</li>
             <li><b>Mac com chip Apple:</b> arraste o TributaBrasil para Aplicativos. Se aparecer “está danificado”, abra o Terminal, rode o comando <code>xattr -cr /Applications/TributaBrasil.app</code> e abra o app de novo.</li>
-            <li><b>Google Drive:</b> se avisar que não consegue verificar vírus (arquivo grande), clique em “Fazer o download assim mesmo”.</li>
           </ul>
         </div>
       </div>
@@ -251,17 +250,17 @@ footer{margin-top:auto;background:var(--navy);color:var(--sky);padding:22px 0 30
 // ===== CONFIGURE AQUI =====
 var CONFIG = {
   versao: "1.1.0",
-  windows: "https://drive.google.com/uc?export=download&id=1FYgSkI0BPOp_2YRjBczgCs-GqbTj8730",
-  macArm: "https://drive.google.com/uc?export=download&id=11IHZKJnQATLR62DCTBdU686kUIl991VO",
-  macIntel: "https://drive.google.com/uc?export=download&id=18a97CMZjYXkr0wZsg-P7pkRvBFbo6AZ3",
+  windows: "https://github.com/jvnogueirajustino-create/TributaBrasil-download/releases/download/v1.1.0-atualizado/TributaBrasil-Windows.exe",
+  macArm: "https://github.com/jvnogueirajustino-create/TributaBrasil-download/releases/download/v1.1.0-atualizado/TributaBrasil-Mac-Apple.dmg",
+  macIntel: "https://github.com/jvnogueirajustino-create/TributaBrasil-download/releases/download/v1.1.0-atualizado/TributaBrasil-Mac-Intel.dmg",
   email: "contato@exemplo.com.br"
 };
 // ==========================
 (function(){
   var LABEL = {
-    windows:{btn:"Baixar para Windows", file:"TributaBrasil-Setup-1.1.0.exe · 77,8 MB"},
-    macArm:{btn:"Baixar para Mac (chip Apple)", file:"TributaBrasil-1.1.0-arm64.dmg · 94,5 MB"},
-    macIntel:{btn:"Baixar para Mac (Intel)", file:"TributaBrasil-1.1.0-x64.dmg · 98,8 MB"}
+    windows:{btn:"Baixar para Windows", file:"TributaBrasil-Windows.exe · 77,8 MB"},
+    macArm:{btn:"Baixar para Mac (chip Apple)", file:"TributaBrasil-Mac-Apple.dmg · 94,5 MB"},
+    macIntel:{btn:"Baixar para Mac (Intel)", file:"TributaBrasil-Mac-Intel.dmg · 98,9 MB"}
   };
   document.getElementById("ver").textContent = CONFIG.versao;
   var mail = document.getElementById("mail");
